@@ -186,6 +186,46 @@ h1 {
   color: #222;
   margin-left: 0;
 }
+/*===nira===*/
+#nira{
+  margin: 100px auto 0;
+  max-width: 900px;
+  font-family: 'Lora', serif;
+}
+#nira h1{
+  text-align: center;
+  margin-bottom: 30px;
+}
+#nira .project{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#nira .tagline{
+  width: 90%;
+  text-align: center;
+  line-height: 1.5;
+}
+#nira .project > img{
+  width: 90%;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+#nira ul{
+  width: 90%;
+  padding-left: 1.2em;
+  line-height: 1.8;
+}
+#nira .project > p:last-child{
+  width: 90%;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+#nira .project i:before {
+  font-size: 35px;
+  color: #222;
+  margin-left: 0;
+}
 /*===portfolio===*/
 #portfolio{
   margin: 100px 0;
